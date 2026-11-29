@@ -1,0 +1,103 @@
+@charset "UTF-8";
+/* Configuració de la pàgina */
+/* He creat l'estil de les caixes i quan s'apliquen 
+a les diferents seccions, a més de que siguin flexibles */
+
+
+* { box-sizing: border-box;
+}
+body {
+    background-color: #ecf0f1;
+}
+body {
+    font-family: Arial, sans-serif;
+    color: #2c3e50;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Capçalera: Definir els colors i l'espaiament */
+header {
+    width: 100%;
+    background-color: #2c3e50;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
+/* Navegació horitzontal: Posar-los junts al costat */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+/* Hover efecte per als enllaços de navegació: Al tocar els enllaços 
+surtin de color blau i subrallats de blanc  */
+nav a:hover {
+    color: #3498db;
+    text-decoration: underline;
+}
+/* En la part principal, he definit l'amplada 
+i l'espaiat y també que els articles estiguin en columna */
+main {
+    width: 70%;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Barra lateral: He definit l'amplada i l'espaiat amb el color de fons */
+aside {
+    width: 28%;
+    margin-left: auto;
+    background-color: #ecf0f1;
+    padding: 25px 20px;
+}
+/* He definit el color i l'espaiat dels títols i de la llista */
+aside h2 {
+   color: #1e8449;
+   margin-bottom: 12px;
+}
+/* He definit l'espaiat de la llista i que estiguin en columna */
+aside ul {
+ padding-left: 20px;
+ display: flex;
+ flex-direction: column;
+ gap: 8px;
+}
+/* El color dels punts de la llista de la barra lateral */
+aside li::marker {
+    color: #27ae60;
+}
+
+/* articles: Definir l'estil dels articles */
+article {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+    border-left: 4px solid #27ae60;
+}
+/* Espaiat dels títols dels articles */
+article h2 {
+    margin-top: 8px;
+}
+
+/* Peu de pàgina: Definir els colors i l'espaiament */
+footer {
+    width: 100%;
+    background-color: #2c3e50;
+    color: #808384;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+
+    
